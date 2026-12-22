@@ -1,4 +1,4 @@
-2. Develop a stack class to hold a maximum of 10 integers with suitable methods . Develop a java main method to illustrate Stack operations.
+
 import java.util.Scanner;
 class Stack {
 int[] stack = new int[10];
