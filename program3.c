@@ -1,4 +1,4 @@
-Create a Java class named Student with USN, name, branch, and phone number as variables. Write a Java program to create n student objects and display their USN, name, branch, and phone number with suitable headings.
+
 import java.util.Scanner;
 class Student {
 	String usn, name, branch;
